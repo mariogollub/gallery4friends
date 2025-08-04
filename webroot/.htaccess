@@ -1,10 +1,10 @@
 # Block the rest...
-RewriteRule ^commentss/ - [F]
+RewriteRule ^comments/ - [F]
 RewriteRule ^logs/ - [F]
 RewriteRule ^posts/ - [F]
 RewriteRule ^sessions/ - [F]
 RewriteRule ^uploads/ - [F]
-RewriteRule ^userss/ - [F]
+RewriteRule ^users/ - [F]
 
 AddType video/mp4 .mp4
 AddType video/webm .webm
